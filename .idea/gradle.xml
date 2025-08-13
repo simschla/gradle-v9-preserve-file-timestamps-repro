@@ -19,10 +19,12 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/app-ok" />
             <option value="$PROJECT_DIR$/build-logic" />
             <option value="$PROJECT_DIR$/list" />
             <option value="$PROJECT_DIR$/utilities" />
             <option value="$PROJECT_DIR$/webapp" />
+            <option value="$PROJECT_DIR$/webapp-ok" />
           </set>
         </option>
       </GradleProjectSettings>

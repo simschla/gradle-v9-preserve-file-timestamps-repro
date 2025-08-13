@@ -17,5 +17,5 @@ plugins {
 }
 
 rootProject.name = 'gradle-v9-preserve-file-timestamps-repro'
-include('app', 'list', 'utilities', 'webapp')
+include('app', 'app-ok', 'list', 'utilities', 'webapp', 'webapp-ok')
 
